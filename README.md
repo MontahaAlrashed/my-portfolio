@@ -18,4 +18,4 @@ A personal website showcasing my education, skills, and projects.
 Computer Science Student – Shaqra University
 
 ## Live Website
-(https://montahaalrashed.github.io/my-cv-website/)
+(https://montahaalrashed.github.io/my-portfolio/)
