@@ -8,10 +8,11 @@ A personal website showcasing my education, skills, and projects.
 - JavaScript
 
 ## Features
-- Responsive design
-- Smooth navigation
-- Interactive project filtering
-
+- Semantic HTML Structure
+- CSS Styling and Layout
+- Navigation Links
+- Organized Content Sections
+  
 ## Author
 **Montaha Alrashed**  
 Computer Science Student – Shaqra University
