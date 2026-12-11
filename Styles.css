@@ -1,0 +1,261 @@
+
+@font-face {
+    font-family: 'SF Compact Rounded';
+    src: url('SFCompactRounded.ttf') format('truetype');
+}
+
+body {
+    font-family: 'SF Compact Rounded', sans-serif;
+}
+
+:root {
+    --accent: #7a5bb5;
+    --soft: #fdeaf2;
+    --bg: #fff;
+    --card: #fff;
+    --ink: #3d3153;
+    --muted: #6f6385;
+    --line: #f6d3e2;
+    --on: #fff;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+.wrap {
+    width: 95%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+
+header {
+    background: var(--soft);
+    text-align: center;
+    padding: 28px 20px 48px;
+    border-radius: 0 0 44px 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    order: 4;
+}
+
+nav a {
+    color: var(--accent);
+    background: var(--card);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 18px;
+    border-radius: 30px;
+}
+
+nav a:hover {
+    background: var(--accent);
+    color: var(--on);
+}
+
+.photo {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 40%;
+    border: 6px solid var(--card);
+    box-shadow: 0 12px 30px #7a5bb533;
+    order: 1;
+}
+
+h1 {
+    color: var(--accent);
+    font-size: clamp(1.9rem, 7vw, 2.8rem);
+    margin-top: 16px;
+    line-height: 1.3;
+    order: 2;
+}
+
+header p {
+    order: 3;
+}
+
+
+section {
+    padding-top: 52px;
+}
+
+h2 {
+    color: var(--accent);
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 5px;
+    border-radius: 9px;
+    background: var(--line);
+}
+
+h3 {
+    font-size: 1.08rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 8px 24px #7a5bb512;
+}
+
+.muted,
+.project p {
+    color: var(--muted);
+}
+
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    min-height: 82px;
+    transition: transform .2s;
+}
+
+.skill:hover {
+    transform: translateY(-4px);
+}
+
+.skill img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.skill span {
+    font-weight: 600;
+}
+
+
+.filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+button {
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--accent);
+    border-radius: 30px;
+    padding: 5px 18px;
+}
+
+button.active {
+    background: var(--accent);
+    color: var(--on);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 14px;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 6px solid var(--accent);
+}
+
+.project[hidden] {
+    display: none;
+}
+
+.tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: auto;
+}
+
+.tags span {
+    background: var(--soft);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 1px 12px;
+    font-size: .8rem;
+}
+
+
+#contact a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 48px 20px 80px;
+}
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .6s, transform .6s;
+}
+
+.js .reveal.show {
+    opacity: 1;
+    transform: none;
+}
+
+
+@media (max-width: 700px) {
+    .wrap {
+        padding: 0 18px;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .skills {
+        grid-template-columns: 1fr;
+    }
+}
